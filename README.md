@@ -18,13 +18,13 @@ Diese Seite bei [https://calliope-pins.github.io/matrix/](https://calliope-pins.
 > * umgekehrt den Inhalt der Matrix im EEPROM speichern und wieder verwenden
 > * orange EEPROM Blöcke sind in der Erweiterung **calliope-net/matrix** enthalten
 
-![](matrix_foto.jpg)
+![](png/matrix_foto.jpg)
 
 Auf dem Foto läuft das folgende Programm mit Hardware v2 und den Erweiterungen:
 * [calliope-net/matrix](https://calliope-net.github.io/matrix)
 * [calliope-net/rtc-uhr](https://calliope-net.github.io/rtc-uhr)
 
-![](mini-matrix-rtc-62.png)
+![](png/mini-matrix-rtc-62.png)
 
 Die Erweiterung **calliope-net/matrix** unterstützt zwei OLED Displays am I²C-Bus gleichzeitig.
 Folgende wurden getestet und können beliebig kombiniert werden:
@@ -86,7 +86,7 @@ Matrix speichert alle Pixel im RAM. Zur Kommunikation mit dem Display über den 
 
 ## Blöcke und Parameter
 
-![](blocks.png)
+![](png/blocks.png)
 
 #### Matrix
 
@@ -170,7 +170,7 @@ Bei Vergrößerung >1 müssen die Parameter *Abstand x, y* angepasst werden.
 
 #### Bilder
 
-![](bilder.png)
+![](png/bilder.png)
 
 > Im Menüpunkt **Bilder** können Bilder (Image-Objekte) aus verschiedenen Quellen erzeugt und in Variablen gespeichert werden.
 > Mit dem oberen Block **zeichne Bild** muss jedes Image-Objekt (Variable) dann an einer bestimmten Position (x, y) in die Matrix gezeichnet werden.
@@ -262,7 +262,7 @@ Folgende Bild-Größen (Breite x Höhe in Pixel) stehen zum selbst Malen zur Ver
 
 #### Bilder Array
 
-![](bilderarray.png)
+![](png/bilderarray.png)
 
 > Bilder-Array ist ein Array im RAM mit Elementen vom Typ Image. Image ist in MakeCode ein Typ. In den Blöcken ist dieses interne Array mit **Image[]** bezeichnet.
 > Ein Image-Objekt kann eine bestimmte Anzahl Pixel in Breite und Höhe speichern, also ein Bild. (1 Bit pro Pixel.)
@@ -355,7 +355,7 @@ einzufügen (und ersetzen dort Image[]).
 
 #### Geometrie
 
-![](geometrie.png)
+![](png/geometrie.png)
 
 ##### Linie, Fläche in Matrix zeichnen
 
@@ -399,7 +399,7 @@ Auf dem Foto oben ist alles zu sehen.
 
 #### EEPROM
 
-![](eeprom.png)
+![](png/eeprom.png)
 
 > Die orange Blöcke funktionieren nur, wenn ein [SparkFun Qwiic EEPROM Breakout - 512Kbit](https://www.sparkfun.com/products/18355)
 > an den I²C-Bus angesteckt ist. Bestellt werden kann der EEPROM bei [digikey.de](https://www.digikey.de/de/products/detail/sparkfun-electronics/COM-18355/14825470) oder [mouser.de](https://www.mouser.de/ProductDetail/474-COM-18355).
@@ -481,7 +481,7 @@ Block **EEPROM ab** (EEPROM Startadresse, Zeilen von, bis, Bytes, Code, I²C Adr
 * **Knopf A+B geklickt** programmiert den EEPROM. Bei Erfolg leuchtet die RGB-LED grün.
 * **Knopf B geklickt** schreibt das Ergebnis vom Leertest auf das Display. Leer ist ein EEPROM, wenn alle 128 Bytes den Wert 255 haben bzw. alle Bits im EEPROM sind 1.)
 
-![](mini-matrix-eeprom-prog-42.png)
+![](png/mini-matrix-eeprom-prog-42.png)
 
 
 ### Erweiterungen
