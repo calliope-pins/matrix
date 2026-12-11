@@ -21,12 +21,12 @@ Diese Seite bei [https://calliope-pins.github.io/matrix/](https://calliope-pins.
 ![](png/matrix_foto.jpg)
 
 Auf dem Foto läuft das folgende Programm mit Hardware v2 und den Erweiterungen:
-* [calliope-net/matrix](https://calliope-net.github.io/matrix)
+* [calliope-net/matrix](https://calliope-pins.github.io/matrix)
 * [calliope-net/rtc-uhr](https://calliope-net.github.io/rtc-uhr)
 
 ![](png/mini-matrix-rtc-62.png)
 
-Die Erweiterung **calliope-net/matrix** unterstützt zwei OLED Displays am I²C-Bus gleichzeitig.
+Die Erweiterung **calliope-pins/matrix** unterstützt zwei OLED Displays am I²C-Bus gleichzeitig.
 Folgende wurden getestet und können beliebig kombiniert werden:
 
 * [Grove - OLED Display 1.12 (SH1107) V3.0 - SPI/IIC -3.3V/5V](https://wiki.seeedstudio.com/Grove-OLED-Display-1.12-SH1107_V3.0/)
@@ -49,7 +49,7 @@ Dieses Repository kann als **Erweiterung** in MakeCode hinzugefügt werden.
 * mit Calliope 1.3 (v1) funktioniert diese Erweiterung nicht
 * klicke auf **Erweiterungen**
 * schreibe die folgende **Projekt-URL**:
-* **calliope-net/matrix**
+* **calliope-pins/matrix**
 * mit der Tastatur oben in das weiße Feld und klicke auf ENTER
 * klicke auf das Rechteck **matrix** (kann von der Tastatur verdeckt sein)
 * jetzt hat die Liste den neuen Eintrag **Matrix** bekommen
@@ -501,12 +501,12 @@ Block **EEPROM ab** (EEPROM Startadresse, Zeilen von, bis, Bytes, Code, I²C Adr
 > [Alle I²C-Module und Bezugsquellen (Hardware).](https://calliope-net.github.io/i2c-liste#bezugsquellen)
 
 
-#### Blocks preview ![Build status badge](https://github.com/calliope-net/matrix/workflows/MakeCode/badge.svg)
+#### Blocks preview ![Build status badge](https://github.com/calliope-pins/matrix/workflows/MakeCode/badge.svg)
 
 This image shows the blocks code from the last commit in master.
 This image may take a few minutes to refresh.
 
-![A rendered view of the blocks](https://github.com/calliope-net/matrix/raw/master/.github/makecode/blocks.png)
+![A rendered view of the blocks](https://github.com/calliope-pins/matrix/raw/master/.github/makecode/blocks.png)
 
 #### Metadaten (verwendet für Suche, Rendering)
 
