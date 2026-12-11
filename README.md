@@ -21,7 +21,7 @@ Diese Seite bei [https://calliope-pins.github.io/matrix/](https://calliope-pins.
 ![](png/matrix_foto.jpg)
 
 Auf dem Foto läuft das folgende Programm mit Hardware v2 und den Erweiterungen:
-* [calliope-net/matrix](https://calliope-pins.github.io/matrix)
+* [calliope-pins/matrix](https://calliope-pins.github.io/matrix)
 * [calliope-net/rtc-uhr](https://calliope-net.github.io/rtc-uhr)
 
 ![](png/mini-matrix-rtc-62.png)
